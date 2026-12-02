@@ -1,1 +1,1 @@
-print('hi Jayden')
+print ("I", "like", "chickens", sep="$")

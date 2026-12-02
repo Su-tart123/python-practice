@@ -1,1 +1,5 @@
-print('hi Jayden again')
+n = int(input())
+if n == 5:
+    print("equal")
+else:
+    print("not equal")
